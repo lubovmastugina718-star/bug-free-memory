@@ -7,3 +7,7 @@ Initial commit.
 ## Update
 
 Update package.json
+
+## Update
+
+Add error recovery
