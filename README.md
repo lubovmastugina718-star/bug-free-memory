@@ -11,3 +11,7 @@ Update package.json
 ## Update
 
 Add error recovery
+
+## Update
+
+Add logging
