@@ -15,3 +15,7 @@ Add error recovery
 ## Update
 
 Add logging
+
+## Update
+
+Update environment variables
