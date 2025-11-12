@@ -9,3 +9,5 @@ node_modules/
 # Clean up code
 
 # Update build script
+
+# Fix bug in validation
