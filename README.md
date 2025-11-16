@@ -19,3 +19,7 @@ Add logging
 ## Update
 
 Update environment variables
+
+## Update
+
+Add error recovery
