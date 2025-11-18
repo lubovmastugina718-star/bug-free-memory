@@ -23,3 +23,7 @@ Update environment variables
 ## Update
 
 Add error recovery
+
+## Update
+
+Update README with examples
