@@ -27,3 +27,7 @@ Add error recovery
 ## Update
 
 Update README with examples
+
+## Update
+
+Fix compatibility issue
