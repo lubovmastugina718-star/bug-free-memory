@@ -31,3 +31,7 @@ Update README with examples
 ## Update
 
 Fix compatibility issue
+
+## Update
+
+Update environment variables
