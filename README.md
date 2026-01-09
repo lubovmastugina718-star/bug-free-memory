@@ -45,3 +45,7 @@ Fix edge case
 ## Update
 
 Update config files
+
+## Update
+
+Add type hints
