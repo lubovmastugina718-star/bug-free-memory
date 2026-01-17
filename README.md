@@ -49,3 +49,5 @@ Update config files
 ## Update
 
 Add type hints
+
+# Refactor code structure
