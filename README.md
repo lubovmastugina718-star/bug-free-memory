@@ -51,3 +51,7 @@ Update config files
 Add type hints
 
 # Refactor code structure
+
+## Update
+
+Fix linting errors
