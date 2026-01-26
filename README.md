@@ -55,3 +55,7 @@ Add type hints
 ## Update
 
 Fix linting errors
+
+## Update
+
+Add type hints
