@@ -59,3 +59,7 @@ Fix linting errors
 ## Update
 
 Add type hints
+
+## Update
+
+Improve error messages
