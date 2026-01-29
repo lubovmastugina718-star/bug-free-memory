@@ -63,3 +63,7 @@ Add type hints
 ## Update
 
 Improve error messages
+
+## Update
+
+Improve performance
